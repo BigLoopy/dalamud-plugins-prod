@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "Author": "BigLoopy",
+    "Name": "Sahlad Bar",
+    "InternalName": "SahladBar",
+    "AssemblyVersion": "0.8.2.0",
+    "Description": "Records your bags, retainers, saddlebags, glamour storage and homes as you visit them, across all your characters. Search everything in one place, spot spare items worth selling (with Universalis prices and troll-listing checks), and see which mounts, minions, orchestrion rolls, emotes, logs and quests you still need.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "inventory",
+      "retainers",
+      "market",
+      "collections"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Where is everything, what could you sell, and what is left to collect?",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/BigLoopy/dalamud-plugins-prod",
+    "LastUpdate": 1796507538,
+    "DownloadLinkInstall": "https://github.com/BigLoopy/dalamud-plugins-prod/releases/download/sahladbar-v0.8.2.0/SahladBar.zip",
+    "DownloadLinkUpdate": "https://github.com/BigLoopy/dalamud-plugins-prod/releases/download/sahladbar-v0.8.2.0/SahladBar.zip",
+    "DownloadLinkTesting": "https://github.com/BigLoopy/dalamud-plugins-prod/releases/download/sahladbar-v0.8.2.0/SahladBar.zip",
+    "IsTestingExclusive": false
+  }
+]
